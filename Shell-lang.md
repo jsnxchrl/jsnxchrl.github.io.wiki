@@ -14,10 +14,11 @@ works, unless the directory is empty, in which case * will be returned literally
 
 There are many ways to work with recursive commands, including using `$(command)`, piping, and calling `bash -c` recursively. These perform the same task, but with subtly different semantics.
 _______________________________________________________________________
+To alleviate this issues:
 
-Having a consistent type system will help many of these issues, which relate to using human-readable strings as a lingua franca. Clearly typed data and conversions (strong typing) are important for reasoning about the form of data.
+* A consistent type system will help many of these issues, which relate to overreliance on human-readable strings as a lingua franca. Clearly typed data and conversions (strong typing) are important for reasoning about the form of data.
 
-Using explicit variables in a light-weight manner (e.g. lambdas) will help avoid confusion/errors over the string-interpolation method of xargs or even bash.
+* Using explicit variables in a light-weight manner (e.g. lambdas) will help avoid confusion/errors over the string-interpolation method of xargs or even bash.
 
 Since many of the tasks resolve around batches and streams of data, structures in the language should focus on making these as easy to work with as possible. For reference, bash currently will often utilize piping for transforming data streams, and use for loops for performing imperative iteration.
 
