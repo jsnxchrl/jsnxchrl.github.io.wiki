@@ -1,6 +1,6 @@
-Bash has difficulties/quirks with how it deals with strings and the way that people use most commands are either often/sometimes wrong or require difficulty.
+Bash has difficulties/quirks with how it deals with strings and the way that people use most commands are either often/sometimes wrong or require difficulty. Writing 
 `ls | xargs anothercommand`
-is a terse and usually effective way to work on files, but it's often wrong. Using for loops like
+is a terse and usually effective way to work on files, but can cause errors if file names contain any whitespace. Using for loops like
 `for x in *; do
 ... some code ...
 done`
