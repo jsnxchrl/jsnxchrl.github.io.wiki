@@ -20,7 +20,7 @@ To alleviate these issues:
 
 * Enforce a consistent type system. Clearly-typed data and conversions (strong typing) are important for reasoning about the form of data.
 
-* Use explicit variables in a light-weight manner (e.g. lambdas) will help avoid confusion/errors over the string-interpolation method of xargs or even bash.
+* Use explicit variables with a lightweight syntax, (such as lambdas) to avoid confusion/errors over string-interpolation-based methods.
 
 * Since many of the tasks revolve around batches and streams of data, focus on making these as easy to work with as possible. Bash currently will often utilize piping for transforming data streams, and use for loops for performing imperative iteration.
 
