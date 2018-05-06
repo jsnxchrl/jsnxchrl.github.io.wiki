@@ -1,4 +1,4 @@
-Bash is error-prone. The easiest commands are often wrong:
+Bash philosophy around strings is error-prone. The easiest commands are often wrong:
 
 * Writing 
 `ls | xargs anothercommand`
