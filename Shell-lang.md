@@ -1,4 +1,4 @@
-Bash has difficulties/quirks with how it deals with strings and the way that people use most commands are either often/sometimes wrong or require difficulty.
+Bash has difficulties/quirks with how it deals with strings and the way that people use most commands are either wrong or contain extra boilerplate to keep them secure.
 
 Writing 
 `ls | xargs anothercommand`
