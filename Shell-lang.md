@@ -12,8 +12,7 @@ works, unless the directory is empty, in which case * will be returned literally
 
 * Using find with the -exec flag can cover many use cases as well, but it adds its own special syntax. This redundancy works counter to the Unix philosophy, and does not integrate well with other features.
 
-There are too many ways to do things, $(some command), calling bash -c recursively, echoing into stdin, setting to a variable and evaluating again (x=$(command), $x) that can be equivalent, but might also have subtly different semantics.
-
+There are many ways to work with recursive commands, including using $(command), piping, calling bash -c recursively. These perform the same task, but with different semantics.
 _______________________________________________________________________
 
 Having a consistent type system will help many of these issues, which relate to using human-readable strings as a lingua franca. Clearly typed data and conversions (strong typing) are important for reasoning about the form of data.
