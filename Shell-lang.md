@@ -18,7 +18,7 @@ Ultimately, these issues spring from the over-reliance on using untyped, human-r
 _______________________________________________________________________
 To alleviate this issues:
 
-* A consistent type system will help many of these issues, which relate to overreliance on human-readable strings as a lingua franca. Clearly typed data and conversions (strong typing) are important for reasoning about the form of data.
+* A consistent type system will help many of these issues, Clearly-typed data and conversions (strong typing) are important for reasoning about the form of data.
 
 * Using explicit variables in a light-weight manner (e.g. lambdas) will help avoid confusion/errors over the string-interpolation method of xargs or even bash.
 
