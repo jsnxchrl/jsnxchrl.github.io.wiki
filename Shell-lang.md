@@ -26,6 +26,6 @@ To alleviate these issues:
 
 _______________________________________________________________________
 
-Syntactically and for ease of learning, syntax should relate to both bash, and from other popular/relevant scripting languages (e.g. python, ruby). 
+Syntactically and for ease of learning, syntax should relate to both bash, and from other popular/relevant scripting languages (e.g. python, ruby).
 
-Besides language, the application should be portable with few dependencies on the system. For a similar reason, the standard library ought to be small, and using external programs as in bash should be relatively easy, though internal functions should replace these when it improves safety/usability (such as with rm, or programs with easily-confused arguments)
+The interpreter should be portable with few dependencies on the system to support easy deployment and distribution into bare systems. For a similar reason, the standard library ought to be small, and using external programs as in bash should be relatively easy, though internal functions should replace these when it improves safety/usability (such as with rm, or programs with easily-confused arguments)
