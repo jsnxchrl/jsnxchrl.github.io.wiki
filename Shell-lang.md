@@ -1,4 +1,4 @@
-The way that bash deals with strings is error-prone. Commands require either defensive boilerplate or can cause unexpected errors.
+Bash's representation and usage of strings is error-prone. Commands require either defensive boilerplate or can cause unexpected errors.
 
 Writing 
 `ls | xargs anothercommand`
