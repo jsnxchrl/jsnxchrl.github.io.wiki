@@ -1,6 +1,6 @@
 Bash has difficulties/quirks with how it deals with strings and the way that people use most commands are either often/sometimes wrong or require difficulty. Writing 
 `ls | xargs anothercommand`
-is usually a terse and effective way to work on files, but can cause errors if file names contain any whitespace. Using for loops like
+is terse way to work on many files, but can cause errors if file names contain any whitespace. Using for loops like
 `for x in *; do
 ... some code ...
 done`
