@@ -1,10 +1,12 @@
-Bash has difficulties/quirks with how it deals with strings and the way that people use most commands are either often/sometimes wrong or require difficulty. Writing 
+Bash has difficulties/quirks with how it deals with strings and the way that people use most commands are either often/sometimes wrong or require difficulty.
+
+Writing 
 `ls | xargs anothercommand`
 is terse way to work on many files, but can cause errors if file names contain any whitespace. Using for loops like
 `for x in *; do
 ... some code ...
 done` 
-work, unless the directory are empty, in which case * will be returned literally (requiring the addition of a `[ -f $x ]` check to be stuck in there as boilerplate.
+works, unless the directory are empty, in which case * will be returned literally (requiring the addition of a `[ -f $x ]` check to be stuck in there as boilerplate.
 
 Using -exec with the find command is yet another way to workaround different requirements, but this redundancy works counter to the unix philosophy.
 
