@@ -2,7 +2,7 @@ Bash is error-prone. The easiest commands are often wrong:
 
 * Writing 
 `ls | xargs anothercommand`
-is terse way to work on many files, but can cause errors if file names contain any whitespace. 
+is terse way to work on many files, but can cause errors if file names contain any whitespace, since xargs splits on whitespace.
 
 * Using for loops like
 `for x in *; do
@@ -13,6 +13,8 @@ works, unless the directory is empty, in which case * will be returned literally
 * Using find with the -exec flag can cover many use cases as well, but it adds its own special syntax. This redundancy works counter to the Unix philosophy, and does not integrate well with other features.
 
 There are many ways to work with recursive commands, including using `$(command)`, piping, and calling `bash -c` recursively. These perform the same task, but with subtly different semantics.
+
+Ultimately, these issues spring from the over-reliance on using untyped, human-readable string for communication with bash and between processes. Because there is no explict separation between text, features and applications decide independently how to handle different cases. Because the syntax for calling processes does not make explicit the argument list, bash often uses error-prone string interpolation.
 _______________________________________________________________________
 To alleviate this issues:
 
@@ -20,7 +22,9 @@ To alleviate this issues:
 
 * Using explicit variables in a light-weight manner (e.g. lambdas) will help avoid confusion/errors over the string-interpolation method of xargs or even bash.
 
-Since many of the tasks resolve around batches and streams of data, structures in the language should focus on making these as easy to work with as possible. For reference, bash currently will often utilize piping for transforming data streams, and use for loops for performing imperative iteration.
+* Since many of the tasks resolve around batches and streams of data, structures in the language should focus on making these as easy to work with as possible. For reference, bash currently will often utilize piping for transforming data streams, and use for loops for performing imperative iteration.
+
+_______________________________________________________________________
 
 Syntactically and for ease of learning, syntax should relate to both bash, and from other popular/relevant scripting languages (e.g. python, ruby). 
 
