@@ -22,7 +22,7 @@ To alleviate these issues:
 
 * Using explicit variables in a light-weight manner (e.g. lambdas) will help avoid confusion/errors over the string-interpolation method of xargs or even bash.
 
-* Since many of the tasks revolve around batches and streams of data, structures in the language should focus on making these as easy to work with as possible. For reference, bash currently will often utilize piping for transforming data streams, and use for loops for performing imperative iteration.
+* Since many of the tasks revolve around batches and streams of data, structures in the language should focus on making these as easy to work with as possible. Bash currently will often utilize piping for transforming data streams, and use for loops for performing imperative iteration.
 
 _______________________________________________________________________
 
