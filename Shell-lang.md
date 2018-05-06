@@ -18,16 +18,16 @@ There are many different ways to perform actions on command outputs, including u
 _______________________________________________________________________
 To alleviate these issues:
 
-* Enforce a consistent type system. Clearly-typed data and conversions (strong typing) are important for reasoning about the form of data.
+* **Enforce a consistent type system. **Clearly-typed data and conversions (strong typing) are important for reasoning about the form of data.
 
-* Use explicit variables with a lightweight syntax to avoid confusion/errors with string-interpolation-based methods.
+* **Use explicit variables with a lightweight syntax **to avoid confusion/errors with string-interpolation-based methods.
 
-* Since many of the tasks revolve around batches and streams of data, focus on making these as easy to work with as possible. Bash currently will often utilize piping for transforming data streams, and use for loops for performing imperative iteration.
+* Since many of the tasks revolve around batches and streams of data, **focus on making these as easy to work with as possible**. Bash currently will often utilize piping for transforming data streams, and use for loops for performing imperative iteration.
 
 _______________________________________________________________________
 
 The language has a few additional requirements:
 
-* For ease of learning, syntax should relate to both bash, and other popular/relevant scripting languages (e.g. python, ruby).
+* For ease of learning, **syntax should be similar to bash, and other popular/relevant scripting languages **(e.g. python, ruby).
 
-* The interpreter should be portable with few dependencies on the system to support easy deployment and distribution into bare systems. For a similar reason, the standard library ought to be small, and using external programs as in bash should be relatively easy, though internal functions should replace these when it improves safety/usability (such as with rm, or programs with easily-confused arguments)
+* **The interpreter should be portable**, with few dependencies on the system to support easy deployment and distribution into bare systems. For a similar reason, the standard library ought to be small, and using external programs as in bash should be relatively easy, though internal functions should replace these when it improves safety/usability (such as with rm, or programs with easily-confused arguments)
