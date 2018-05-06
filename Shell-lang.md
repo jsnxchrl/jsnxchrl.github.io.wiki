@@ -12,10 +12,7 @@ works, unless the directory is empty, in which case * will be returned literally
 
 * Using find with the -exec flag can cover many use cases as well, but it adds its own special syntax. This redundancy works counter to the Unix philosophy, and does not integrate well with other features.
 
-
-There's too many ways to do things, $(some command), calling bash -c recursively, echoing into stdin, setting to a variable and evaluating again (x=$(command), $x) that can be equivalent, but might also have subtly different semantics.
-
-Using * globs based on files, unless there aren't any (above) or it's inside of [[ ]] conditionals, on the correct side of course. Likewise quotes affect other parts of the evaluation.
+* There are too many ways to do things, $(some command), calling bash -c recursively, echoing into stdin, setting to a variable and evaluating again (x=$(command), $x) that can be equivalent, but might also have subtly different semantics.
 
 _______________________________________________________________________
 
