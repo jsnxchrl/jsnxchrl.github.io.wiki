@@ -16,7 +16,7 @@ There are many ways to work with recursive commands, including using `$(command)
 
 Ultimately, these issues spring from the over-reliance on using untyped, human-readable string for communication with bash and between processes. Because there is no explict separation between text, features and applications decide independently how to handle different cases. Because the syntax for calling processes does not make explicit the argument list, users are forced to contemplate the exact way that strings will be grouped and parsed. This is made more difficult due to inconsistencies in how applications handle these arguments, (for the reason above).
 _______________________________________________________________________
-To alleviate this issues:
+To alleviate these issues:
 
 * A consistent type system will help many of these issues, Clearly-typed data and conversions (strong typing) are important for reasoning about the form of data.
 
