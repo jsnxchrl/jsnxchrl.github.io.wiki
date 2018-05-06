@@ -6,7 +6,7 @@ is terse way to work on many files, but can cause errors if file names contain a
 `for x in *; do
 ... some code ...
 done` 
-works, unless the directory is empty, in which case * will be returned literally (requiring the addition of a `[ -f $x ]` check to be stuck in there as boilerplate.
+works, unless the directory is empty, in which case * will be returned literally (requiring the addition of a `[ -f $x ]` check to be stuck in there as boilerplate).
 
 Using -exec with the find command is yet another way to work around different requirements, but this redundancy works counter to the unix philosophy.
 
