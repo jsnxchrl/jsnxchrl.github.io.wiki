@@ -8,13 +8,13 @@ is terse way to work on many files, but can cause errors if file names contain a
 `for x in *; do
 ... some code ...
 done` 
-works, unless the directory is empty, in which case * will be returned literally (requiring the addition of a `[ -f $x ]` check to be stuck in there as boilerplate).
+works, unless the directory is empty, in which case * will be returned literally, requiring the addition of a `[ -f $x ]` check to be added as boilerplate.
 
 * Using find with the -exec flag can cover many use cases as well, but it adds its own special syntax. This redundancy works counter to the Unix philosophy, and does not integrate well with other features.
 
 There are many different ways to perform actions on command outputs, including using `$(command)`, piping, and calling `bash -c` recursively. These perform the same task, but with subtly different semantics.
 
-Ultimately, these issues spring from the over-reliance on using untyped, human-readable string for communication with bash and between processes. Because there is no explict separation between text, features and applications decide independently how to handle different cases. Because the syntax for calling processes does not make explicit the argument list, users are forced to contemplate the exact way that strings will be grouped and parsed. This is made more difficult due to inconsistencies in how applications handle these arguments, (for the reason above).
+Ultimately, these issues spring from the over-reliance on using untyped, human-readable string for communication with bash and between processes. Because there is no explict separation between text, features and applications decide independently how to handle different cases. Because the syntax for calling processes does not make explicit the argument list, users are forced to contemplate the exact way that strings will be grouped and parsed. This is made more difficult due to inconsistencies in how applications handle these arguments for the reason above.
 _______________________________________________________________________
 To alleviate these issues:
 
